@@ -80,9 +80,6 @@ button, input[type="reset"], .button {
     padding: 8px 12px;
 }
 
-.button {
-    text-decoration: none;
-}
 
 button:hover, .button:hover {
     background-color: #2c6d55;
